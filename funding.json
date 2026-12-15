@@ -1,0 +1,49 @@
+{
+  "entity": {
+    "description": "Solo founder of Infinex, India. Maintainer of Kanoon Open Templates, an MIT-licensed open library of Indian legal document templates and multilingual schemas extracted from the live KanoonAI product (200 document types, 79 languages).",
+    "email": "pankachray07@gmail.com",
+    "name": "Pankach Ray",
+    "role": "maintainer",
+    "type": "individual",
+    "webpageUrl": {
+      "url": "https://infinexai.vercel.app"
+    }
+  },
+  "funding": {
+    "channels": [],
+    "plans": [
+      {
+        "amount": 500000,
+        "currency": "INR",
+        "description": "Requesting INR 5,00,000 over 12 months. Milestones: Q1 public repo with 50 templates and docs; Q2 150 templates, 10-language native review, open eval suite; Q3 community contributors and quarterly forum update; Q4 200 templates and sustainability plan. Funds: maintainer time, native-speaker review, infra.",
+        "frequency": "one-time",
+        "guid": "foss-united-2027",
+        "name": "FOSS United project grant request",
+        "status": "active"
+      }
+    ]
+  },
+  "projects": [
+    {
+      "description": "Open Indian legal document template library and language-access layer (MIT). Templates, document schemas, multilingual validation prompts and evals so anyone can build legal-help tools in Indian languages. New open project; parent product KanoonAI is live and pre-revenue. No user numbers claimed.",
+      "guid": "kanoon-open-templates",
+      "licenses": [
+        "spdx:MIT"
+      ],
+      "name": "Kanoon Open Templates",
+      "repositoryUrl": {
+        "url": "https://github.com/hexray1/kanoon-open-templates"
+      },
+      "tags": [
+        "legal-tech",
+        "india",
+        "multilingual",
+        "access-to-justice"
+      ],
+      "webpageUrl": {
+        "url": "https://kanoonainew.vercel.app"
+      }
+    }
+  ],
+  "version": "v1.0.0"
+}
